@@ -1,0 +1,17 @@
+{
+  "level": 0,
+  "self_play": true,
+  "slide_anim": true,
+  "dark": true,
+  "board_theme": "night",
+  "stockfish_path": "C:/Users/mrnif/Downloads/stockfish/stockfish-windows-x86-64-universal.exe",
+  "eval": true,
+  "show_best": true,
+  "fx_enabled": false,
+  "fx_sound": true,
+  "fx_icons": true,
+  "fx_sides": "both",
+  "fx_mode": "every",
+  "mate_video": true,
+  "trainer": 2
+}
